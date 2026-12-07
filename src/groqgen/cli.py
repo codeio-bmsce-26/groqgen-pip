@@ -13,7 +13,7 @@ def main():
     src.add_argument("-t", "--template", help='e.g. "Write a {tone} poem about {topic}"')
     src.add_argument("-f", "--template-file")
     p.add_argument("-v", "--var", action="append", metavar="KEY=VALUE")
-    p.add_argument("-m", "--model", default="llama-3.3-70b-versatile")
+    p.add_argument("-m", "--model", default="openai/gpt-oss-120b")
     p.add_argument("-s", "--system")
     p.add_argument("--temperature", type=float, default=0.7)
     p.add_argument("--max-tokens", type=int, default=1024)
