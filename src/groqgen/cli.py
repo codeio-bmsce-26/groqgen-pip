@@ -4,7 +4,7 @@ import sys
 
 import httpx
 
-DEFAULT_URL = "https://YOUR-APP.onrender.com"  # your Render URL
+DEFAULT_URL = "http://localhost:3000"  # your Render URL
 
 
 def main():
