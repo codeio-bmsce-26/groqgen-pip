@@ -4,7 +4,7 @@ import sys
 
 import httpx
 
-DEFAULT_URL = "http://localhost:3000"  # your Render URL
+DEFAULT_URL = "https://groqgen-server.onrender.com"  # your Render URL
 
 
 def main():
